@@ -91,8 +91,6 @@ w32tm /query /status
 
 Controlla che la sorgente riporti l’IP del Raspberry e che l’ultima sincronizzazione sia recente. Windows conserva questa sorgente per le sincronizzazioni successive. Per avviarne un’altra a mano, esegui `w32tm /resync` come amministratore. Su un PC gestito da un dominio, segui le impostazioni del tuo amministratore.
 
-[Documentazione Microsoft sul servizio orario di Windows](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings)
-
 ## Licenza
 
 [MIT](LICENSE)
