@@ -242,16 +242,7 @@ cat /boot/firmware/cmdline.txt
 | PPS mai selezionato | Controlla `ntpshmmon`, ora NMEA, `Reach` e `LastRx`. Un impulso da solo non identifica il secondo UTC. |
 | Timeout dal client | Verifica indirizzo, rete `allow`, firewall UDP 123 e isolamento tra client Wi-Fi. |
 
-## 8. Aggiornamento e reinstallazione
-
-### Reinstallazione su una nuova microSD
-
-1. Conserva la vecchia scheda e annota il nome utente, la prenotazione DHCP, la rete autorizzata e le eventuali modifiche a Chrony.
-2. Mantieni il cablaggio della sezione 1. Prepara la nuova scheda seguendo la sezione 2.
-3. Ripeti la sezione 3 per scaricare il progetto da GitHub e installarlo. Se devi riprodurre una revisione precisa, prima di eseguire l’installer usa `git checkout --detach HASH` sostituendo `HASH` con il codice del commit salvato in precedenza.
-4. Ripristina la rete autorizzata e la politica di fallback della sezione 4. Ripeti le verifiche delle sezioni 5 e 6.
-
-Per annotare il commit della versione funzionante esegui `git -C ~/ServerNTP rev-parse HEAD` e conserva il risultato fuori dalla microSD.
+## 8. Aggiornamento
 
 ### Aggiornamento di una copia già installata
 
