@@ -47,7 +47,7 @@ Le due righe VCC sono alternative. **Collega una sola alimentazione**, dopo aver
 
 ## 2. Preparazione del Raspberry Pi
 
-1. Con [Raspberry Pi Imager](https://www.raspberrypi.com/software/) scrivi Raspberry Pi OS Lite **Trixie a 64 bit** su una microSD dedicata. Conserva una copia della scheda precedente.
+1. Con [Raspberry Pi Imager](https://www.raspberrypi.com/software/) scrivi Raspberry Pi OS Lite **Trixie a 64 bit** su una microSD dedicata.
 2. Nelle personalizzazioni imposta nome host `serverntp`, utente e credenziali, abilita SSH e configura la rete. Evita due dispositivi con lo stesso nome o indirizzo IP sulla LAN.
 3. Avvia il Raspberry. Se lavori direttamente sul Raspberry, apri il terminale e passa alla verifica della piattaforma. Per lavorare via SSH esegui il comando seguente sostituendo `utente` con il nome scelto. Se il nome locale non si risolve, usa l'IP assegnato dal router.
 
