@@ -73,7 +73,7 @@ L'installazione modifica la configurazione di avvio, la console seriale, il nome
 sudo apt update
 sudo apt install -y git python3 less nano
 cd ~
-git clone https://github.com/abrosio/ServerNTP.git
+git clone https://github.com/abrosio/Astronomy-ServerNTP-GPS.git ServerNTP
 cd ~/ServerNTP
 git log -1 --oneline
 less ServerNTP.py
