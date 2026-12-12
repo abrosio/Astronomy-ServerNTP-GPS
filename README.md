@@ -1,4 +1,4 @@
-# Astronomy GPS NTP Server
+# ABObservatory GPS NTP Server
 
 Trasforma un **Raspberry Pi 3** in un server orario per la rete locale. Il GPS fornisce l’ora UTC e il segnale PPS, un impulso al secondo, aiuta il Raspberry a sincronizzarsi con precisione. Gli altri dispositivi possono usare il Raspberry come server NTP.
 
