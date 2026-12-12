@@ -2,6 +2,8 @@
 
 Trasforma un **Raspberry Pi 3** in un server orario per la rete locale. Il GPS fornisce l’ora UTC e il segnale PPS, un impulso al secondo, aiuta il Raspberry a sincronizzarsi con precisione. Gli altri dispositivi possono usare il Raspberry come server NTP.
 
+In astronomia, il server permette di sincronizzare i computer di un osservatorio sulla stessa ora UTC. È utile per confrontare gli orari delle immagini FITS con i log di acquisizione, abbinare le riprese di più camere all-sky e coordinare osservazioni di meteore, occultazioni stellari e transiti di esopianeti. Se serve misurare con precisione l’istante di un evento, verifica anche il ritardo della camera e come il software registra l’inizio dell’esposizione.
+
 ## 1. Prepara il Raspberry Pi
 
 Servono un **Raspberry Pi 3 A+, B o B+**, una microSD, un alimentatore e un modulo GPS **NEO-7M** con antenna e uscita PPS accessibile. Per l’installazione serve una connessione a Internet.
