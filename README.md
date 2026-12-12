@@ -12,11 +12,11 @@ Con il GPS agganciato e il PPS selezionato, il server opera a **Stratum 1**. Se 
 
 ### Configurazione di riferimento
 
-| Componente | Configurazione rilevata sul Raspberry Pi |
+| Componente | Configurazione |
 | --- | --- |
-| Scheda | Raspberry Pi 3 Model B+ Rev 1.4, connettore a 40 pin |
+| Scheda | Raspberry Pi 3 Model B+ o superiore |
 | Sistema | Trixie (Debian 13), arm64 |
-| Ricevitore GPS | NMEA su UART a 9600 baud, uscita PPS separata |
+| Ricevitore GPS | Modulo NEO-7M |
 | Seriale | `/dev/serial0` collegata a `/dev/ttyS0` |
 | Impulso di sincronizzazione | GPIO18 (BCM), pin fisico 12, `/dev/pps0` |
 | Servizi | GPSD per NMEA, Chrony per la sincronizzazione e il servizio NTP |
